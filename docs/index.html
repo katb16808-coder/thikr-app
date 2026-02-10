@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thikr — تحميل التطبيق</title>
+  <meta name="description" content="صفحة تحميل رسمية لتطبيق Thikr (Android) عبر GitHub Releases" />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --panel:#0f1a2e;
+      --panel2:#0b1526;
+      --text:#eaf0ff;
+      --muted:#a9b7d6;
+      --accent:#5eead4;
+      --accent2:#60a5fa;
+      --danger:#fb7185;
+      --border:rgba(255,255,255,.08);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: radial-gradient(1200px 500px at 50% -10%, rgba(96,165,250,.25), transparent 60%),
+                  radial-gradient(800px 400px at 20% 10%, rgba(94,234,212,.18), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+    .wrap{width:min(980px,100%)}
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      justify-content:space-between;
+      margin-bottom:18px;
+      flex-wrap:wrap;
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .logo{
+      width:44px;height:44px;
+      border-radius:14px;
+      background: linear-gradient(135deg, rgba(94,234,212,.95), rgba(96,165,250,.95));
+      box-shadow: var(--shadow);
+    }
+    h1{margin:0;font-size:22px;letter-spacing:.2px}
+    .tag{
+      font-size:12px;
+      padding:6px 10px;
+      border:1px solid var(--border);
+      border-radius:999px;
+      color:var(--muted);
+      background: rgba(255,255,255,.04);
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:16px;
+    }
+    @media (max-width: 860px){
+      .grid{grid-template-columns:1fr}
+    }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.03));
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .card .head{
+      padding:18px 18px 0 18px;
+    }
+    .card .body{
+      padding:18px;
+    }
+    .subtitle{color:var(--muted); margin:8px 0 0 0; line-height:1.7}
+    .pillrow{
+      display:flex; gap:8px; flex-wrap:wrap; margin-top:12px
+    }
+    .pill{
+      background: rgba(255,255,255,.04);
+      border:1px solid var(--border);
+      color:var(--muted);
+      padding:7px 10px;
+      border-radius:999px;
+      font-size:12px;
+    }
+
+    .actions{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top:16px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      padding:12px 14px;
+      border-radius:14px;
+      border:1px solid var(--border);
+      text-decoration:none;
+      color:var(--text);
+      background: rgba(255,255,255,.04);
+      transition:.15s ease;
+      font-weight:600;
+      cursor:pointer;
+      user-select:none;
+    }
+    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.06)}
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(94,234,212,.9), rgba(96,165,250,.9));
+      border: none;
+      color:#061021;
+    }
+    .btn.primary:hover{filter:saturate(1.08)}
+    .btn.ghost{background: transparent}
+    .small{
+      font-size:12px;
+      color:var(--muted);
+      margin-top:10px;
+      line-height:1.7;
+    }
+
+    .box{
+      background: rgba(0,0,0,.15);
+      border:1px solid var(--border);
+      border-radius: 14px;
+      padding:14px;
+    }
+    .mono{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      font-size:12px;
+      color:#dbe7ff;
+      word-break:break-all;
+    }
+    .list{
+      margin:10px 0 0 0;
+      padding:0 18px 0 0;
+      color:var(--muted);
+      line-height:1.9;
+    }
+    .qr{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      align-items:center;
+      text-align:center;
+    }
+    .qr img{
+      width:180px; height:180px;
+      border-radius:16px;
+      border:1px solid var(--border);
+      background: white;
+      padding:10px;
+    }
+    .footer{
+      margin-top:14px;
+      color:rgba(255,255,255,.45);
+      font-size:12px;
+      text-align:center;
+    }
+    .warn{
+      color:#ffd7de;
+      border-color: rgba(251,113,133,.35);
+      background: rgba(251,113,133,.08);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Thikr — تحميل التطبيق</h1>
+          <div class="tag">Android • صفحة رسمية عبر GitHub Pages</div>
+        </div>
+      </div>
+      <div class="tag" id="versionTag">الإصدار: v1.1.0</div>
+    </header>
+
+    <div class="grid">
+      <!-- LEFT -->
+      <section class="card">
+        <div class="head">
+          <p class="subtitle">
+            اضغطي زر التحميل لتثبيت التطبيق مباشرة، أو افتحي صفحة الإصدار لعرض التفاصيل.
+          </p>
+
+          <div class="pillrow">
+            <span class="pill">تصميم RTL</span>
+            <span class="pill">رابط مباشر للـ APK</span>
+            <span class="pill">Responsive للموبايل</span>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary" id="downloadBtn" href="#" target="_blank" rel="noopener">
+              ⬇️ تحميل APK
+            </a>
+            <a class="btn" id="releaseBtn" href="#" target="_blank" rel="noopener">
+              🧾 صفحة الإصدار
+            </a>
+            <button class="btn ghost" id="copyBtn" type="button">📋 نسخ رابط التحميل</button>
+          </div>
+
+          <div class="small">
+            إذا ظهرت رسالة “لا يمكن تثبيت التطبيق”: افتحي <b>الإعدادات</b> → <b>التطبيقات</b> → <b>تثبيت تطبيقات غير معروفة</b> وفعّلي المتصفح.
+          </div>
+        </div>
+
+        <div class="body">
+          <div class="box">
+            <div class="mono" id="apkUrlText"></div>
+          </div>
+
+          <ol class="list">
+            <li>نزّلي الملف.</li>
+            <li>افتحي الملف من التنزيلات.</li>
+            <li>وافقي على التثبيت.</li>
+          </ol>
+
+          <div class="box warn" style="margin-top:14px">
+            <b>ملاحظة:</b> حاليًا الملف المرفوع اسمه <span class="mono">app-debug.apk</span>. للإصدار الرسمي لاحقًا ارفعي <b>app-release.apk (signed)</b> بدل debug.
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT -->
+      <aside class="card">
+        <div class="head">
+          <p class="subtitle" style="margin-bottom:0">امسحي QR للتنزيل على الهاتف</p>
+        </div>
+        <div class="body">
+          <div class="qr">
+            <img id="qrImg" alt="QR Code" />
+            <div class="small">
+              أو افتحي الرابط من هنا:
+              <div class="mono" id="siteUrlText"></div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="footer">
+      © Thikr • Hosted on GitHub Pages
+    </div>
+  </div>
+
+  <script>
+    // عدّلي فقط لو غيّرتِ الإصدار لاحقًا
+    const VERSION = "v1.1.0";
+    const APK_URL = "https://github.com/katb16808-coder/thikr-app/releases/download/v1.1.0/app-debug.apk";
+    const RELEASE_URL = "https://github.com/katb16808-coder/thikr-app/releases/tag/v1.1.0";
+    const SITE_URL = "https://katb16808-coder.github.io/thikr-app/";
+
+    document.getElementById("versionTag").textContent = "الإصدار: " + VERSION;
+    document.getElementById("downloadBtn").href = APK_URL;
+    document.getElementById("releaseBtn").href = RELEASE_URL;
+
+    document.getElementById("apkUrlText").textContent = APK_URL;
+    document.getElementById("siteUrlText").textContent = SITE_URL;
+
+    // QR عبر خدمة بسيطة (ممتازة ومباشرة)
+    const qr = document.getElementById("qrImg");
+    qr.src = "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=" + encodeURIComponent(APK_URL);
+
+    document.getElementById("copyBtn").addEventListener("click", async () => {
+      try{
+        await navigator.clipboard.writeText(APK_URL);
+        document.getElementById("copyBtn").textContent = "✅ تم النسخ";
+        setTimeout(()=> document.getElementById("copyBtn").textContent = "📋 نسخ رابط التحميل", 1200);
+      }catch(e){
+        alert("انسخي الرابط يدويًا من المربع.");
+      }
+    });
+  </script>
+</body>
+</html>
